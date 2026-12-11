@@ -1,0 +1,29 @@
+# Data, weights and experiment outputs are downloaded/generated locally.
+/dataset/*
+!/dataset/annotations/
+!/dataset/ov_usis_a_categories.txt
+/pretrained/
+/output/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Python and native build products.
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.a
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local editor settings.
+.vscode/
+.idea/
+.codex
+.DS_Store
